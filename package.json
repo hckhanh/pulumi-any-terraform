@@ -18,7 +18,7 @@
     "@swc-node/register": "1.12.1",
     "@swc/core": "1.16.30",
     "@swc/helpers": "0.5.24",
-    "@types/node": "26.6.11",
+    "@types/node": "26.6.12",
     "@typescript/native": "npm:typescript@7.0.2",
     "nx": "24.1.1",
     "oxfmt": "0.82.0",
