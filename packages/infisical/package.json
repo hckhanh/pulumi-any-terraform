@@ -18,7 +18,7 @@
     "./package.json": "./package.json"
   },
   "devDependencies": {
-    "@pulumi/pulumi": "3.280.0",
+    "@pulumi/pulumi": "3.281.0",
     "@types/node": "26.6.12",
     "typescript": "npm:@typescript/typescript6@6.0.2"
   },
